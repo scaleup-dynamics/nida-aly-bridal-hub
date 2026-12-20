@@ -1,0 +1,1566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="Private bridal makeup studio in Bahria Town Phase 3, Rawalpindi, with travel across RWP and Islamabad. Women-only appointments, private lookbook, and date checks.">
+<title>Nida Aly Bridal &amp; Glam | Private Studio &amp; RWP/ISB Travel Makeup</title>
+<style>
+  :root {
+    --bg: #FAF6F1;
+    --bg-alt: #F1E9DF;
+    --surface: #FFFFFF;
+    --ink: #221A17;
+    --ink-soft: #4A3D37;
+    --muted: #786A63;
+    --rose: #95615A;
+    --rose-dark: #7F514A;
+    --gold: #B68D4C;
+    --gold-soft: #E5CFA8;
+    --emerald: #2F4F44;
+    --emerald-bg: #E8F0ED;
+    --border: rgba(34, 26, 23, 0.11);
+    --shadow: 0 18px 42px rgba(34, 26, 23, 0.08);
+    --radius: 20px;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    padding-bottom: 92px;
+    overflow-x: hidden;
+  }
+
+  @media (min-width: 900px) {
+    body { padding-bottom: 0; }
+  }
+
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 90;
+    background: rgba(250, 246, 241, 0.94);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-wrap {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: var(--ink);
+  }
+
+  .brand-crest {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--ink);
+    color: var(--gold-soft);
+    display: grid;
+    place-items: center;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 16px;
+    border: 1px solid var(--gold);
+    flex-shrink: 0;
+  }
+
+  .brand-text strong {
+    display: block;
+    font-family: var(--serif);
+    font-size: 18px;
+  }
+
+  .brand-text small {
+    display: block;
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  .desktop-nav {
+    display: none;
+    align-items: center;
+    gap: 6px;
+  }
+
+  @media (min-width: 900px) {
+    .desktop-nav { display: flex; }
+  }
+
+  .nav-tab {
+    background: transparent;
+    border: none;
+    color: var(--ink-soft);
+    font-size: 13.5px;
+    font-weight: 500;
+    padding: 9px 15px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .nav-tab:hover {
+    background: rgba(34, 26, 23, 0.05);
+  }
+
+  .nav-tab.active {
+    background: var(--ink);
+    color: #FFF;
+  }
+
+  .nav-cta {
+    background: var(--rose);
+    color: #FFF;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.18s ease, transform 0.18s ease;
+    white-space: nowrap;
+  }
+
+  .nav-cta:hover {
+    background: var(--rose-dark);
+    transform: translateY(-1px);
+  }
+
+  .mobile-bar {
+    position: fixed;
+    bottom: 12px;
+    left: 12px;
+    right: 12px;
+    z-index: 95;
+    background: var(--ink);
+    border-radius: 999px;
+    padding: 7px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+    box-shadow: 0 14px 34px rgba(34, 26, 23, 0.3);
+  }
+
+  @media (min-width: 900px) {
+    .mobile-bar { display: none; }
+  }
+
+  .mob-tab {
+    background: transparent;
+    border: none;
+    color: rgba(250, 246, 241, 0.72);
+    font-size: 11px;
+    font-weight: 500;
+    padding: 8px 4px;
+    border-radius: 999px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    transition: all 0.2s ease;
+  }
+
+  .mob-tab.active {
+    background: var(--rose);
+    color: #FFF;
+    font-weight: 600;
+  }
+
+  .chapter {
+    display: none;
+    animation: fadeIn 0.35s ease forwards;
+  }
+
+  .chapter.active {
+    display: block;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .container {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 36px 20px 64px;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--emerald);
+    background: var(--emerald-bg);
+    padding: 6px 13px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--serif);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+  }
+
+  h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    margin-bottom: 16px;
+  }
+
+  h2 {
+    font-size: clamp(26px, 3.6vw, 38px);
+    margin-bottom: 12px;
+  }
+
+  p.lead {
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--ink-soft);
+    max-width: 60ch;
+    margin-bottom: 26px;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    align-items: center;
+  }
+
+  @media (min-width: 900px) {
+    .hero-grid {
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 46px;
+    }
+  }
+
+  .btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+
+  .btn-primary {
+    background: var(--ink);
+    color: #FFF;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 999px;
+    font-size: 14.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.18s ease, background 0.18s ease;
+  }
+
+  .btn-primary:hover {
+    background: #382C27;
+    transform: translateY(-2px);
+  }
+
+  .btn-rose {
+    background: var(--rose);
+    color: #FFF;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 999px;
+    font-size: 14.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.18s ease, background 0.18s ease;
+  }
+
+  .btn-rose:hover {
+    background: var(--rose-dark);
+    transform: translateY(-2px);
+  }
+
+  .btn-secondary {
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--border);
+    padding: 12px 18px;
+    border-radius: 999px;
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.18s ease;
+    width: fit-content;
+  }
+
+  .btn-secondary:hover {
+    border-color: var(--ink);
+    background: var(--bg);
+  }
+
+  .trust-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .trust-strip strong {
+    color: var(--ink);
+  }
+
+  .rules-card {
+    background: linear-gradient(155deg, #2A201D 0%, #17110F 100%);
+    color: #FAF6F1;
+    border-radius: 28px;
+    padding: 28px;
+    box-shadow: var(--shadow);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .pill-gold {
+    display: inline-block;
+    background: rgba(229, 207, 168, 0.16);
+    color: var(--gold-soft);
+    border: 1px solid rgba(229, 207, 168, 0.35);
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+  }
+
+  .rules-card h2 {
+    font-size: 24px;
+    margin-bottom: 14px;
+    color: #FFF;
+  }
+
+  .rule-row {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    padding: 13px 15px;
+    border-radius: 14px;
+    margin-bottom: 10px;
+  }
+
+  .rule-row strong {
+    display: block;
+    font-size: 13.5px;
+    color: var(--gold-soft);
+    margin-bottom: 3px;
+  }
+
+  .rule-row span {
+    font-size: 12.8px;
+    color: rgba(250, 246, 241, 0.82);
+    line-height: 1.5;
+    display: block;
+  }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+    margin-top: 32px;
+  }
+
+  @media (min-width: 720px) {
+    .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @media (min-width: 1040px) {
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    box-shadow: 0 8px 24px rgba(34, 26, 23, 0.04);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 34px rgba(34, 26, 23, 0.08);
+  }
+
+  .card-tag {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--rose);
+    margin-bottom: 6px;
+    display: block;
+  }
+
+  .card h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  .card p {
+    font-size: 13.8px;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+
+  .card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+  }
+
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 22px;
+  }
+
+  .filter-btn {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--ink-soft);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .filter-btn:hover {
+    border-color: var(--ink);
+  }
+
+  .filter-btn.active {
+    background: var(--ink);
+    color: #FFF;
+    border-color: var(--ink);
+  }
+
+  .vault-gate {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 26px;
+    padding: 36px 24px;
+    max-width: 540px;
+    margin: 10px auto 0;
+    text-align: center;
+    box-shadow: var(--shadow);
+  }
+
+  .lock-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--bg-alt);
+    color: var(--rose);
+    display: grid;
+    place-items: center;
+    font-size: 24px;
+    margin: 0 auto 16px;
+    border: 1px solid var(--border);
+  }
+
+  .pin-input-row {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0 12px;
+  }
+
+  .pin-input-row input {
+    width: 165px;
+    text-align: center;
+    font-size: 24px;
+    letter-spacing: 0.35em;
+    font-weight: 700;
+    padding: 12px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--ink);
+  }
+
+  .pin-input-row input:focus {
+    outline: none;
+    border-color: var(--rose);
+    background: #FFF;
+  }
+
+  .pin-hint {
+    font-size: 12.5px;
+    color: var(--emerald);
+    background: var(--emerald-bg);
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+    font-weight: 600;
+  }
+
+  .lookbook-unlocked {
+    display: none;
+    animation: fadeIn 0.4s ease forwards;
+  }
+
+  .photo-frame {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    border-radius: 14px;
+    overflow: hidden;
+    position: relative;
+    margin-bottom: 14px;
+    background: var(--bg-alt);
+  }
+
+  .photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+    display: block;
+    transition: transform 0.45s ease;
+  }
+
+  .card:hover .photo-frame img {
+    transform: scale(1.04);
+  }
+
+  .photo-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: rgba(34, 26, 23, 0.78);
+    backdrop-filter: blur(6px);
+    color: #FAF6F1;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 5px 11px;
+    border-radius: 999px;
+    z-index: 2;
+  }
+
+  .duration-pill {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    background: rgba(250, 246, 241, 0.92);
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+    z-index: 2;
+  }
+
+  .look-card.hidden {
+    display: none;
+  }
+
+  .qualifier-panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 26px;
+    padding: 28px;
+    box-shadow: var(--shadow);
+  }
+
+  .mode-switch {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 18px 0 24px;
+  }
+
+  @media (min-width: 700px) {
+    .mode-switch { grid-template-columns: 1fr 1fr; }
+  }
+
+  .mode-card {
+    border: 2px solid var(--border);
+    background: var(--bg);
+    border-radius: 18px;
+    padding: 18px;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .mode-card.active {
+    border-color: var(--rose);
+    background: #FFF;
+    box-shadow: 0 10px 24px rgba(158, 107, 99, 0.12);
+  }
+
+  .mode-card strong {
+    display: block;
+    font-family: var(--serif);
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: var(--ink);
+  }
+
+  .mode-card span {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.5;
+    display: block;
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  @media (min-width: 768px) {
+    .form-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  .field label {
+    display: block;
+    font-size: 12.5px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--ink-soft);
+  }
+
+  .field input, .field select, .field textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    font-family: var(--sans);
+    font-size: 14px;
+    color: var(--ink);
+  }
+
+  .field input:focus, .field select:focus, .field textarea:focus {
+    outline: none;
+    border-color: var(--rose);
+    background: #FFF;
+  }
+
+  .status-box {
+    border-radius: 16px;
+    padding: 16px 18px;
+    margin-top: 10px;
+    font-size: 13.5px;
+    line-height: 1.55;
+  }
+
+  .status-valid {
+    background: var(--emerald-bg);
+    color: var(--emerald);
+    border: 1px solid rgba(47, 79, 68, 0.2);
+  }
+
+  .status-warn {
+    background: #FEF3F2;
+    color: #912018;
+    border: 1px solid rgba(180, 35, 24, 0.2);
+  }
+
+  .toast {
+    display: none;
+    margin-top: 14px;
+    padding: 16px 18px;
+    border-radius: 14px;
+    background: var(--ink);
+    color: #FAF6F1;
+    font-size: 13.5px;
+    line-height: 1.55;
+  }
+
+  .toast strong {
+    color: var(--gold-soft);
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .prep-list {
+    list-style: none;
+    display: grid;
+    gap: 12px;
+    margin-top: 14px;
+  }
+
+  .prep-list li {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px 18px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--ink-soft);
+  }
+
+  .prep-list li strong {
+    color: var(--ink);
+    display: block;
+    margin-bottom: 3px;
+  }
+
+  footer {
+    background: var(--ink);
+    color: rgba(250, 246, 241, 0.82);
+    padding: 42px 20px;
+    margin-top: 44px;
+  }
+
+  .footer-inner {
+    max-width: 1160px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  footer h3 {
+    color: #FFF;
+    font-family: var(--serif);
+    font-size: 17px;
+    margin-bottom: 8px;
+  }
+
+  footer p, footer a {
+    font-size: 13.5px;
+    line-height: 1.7;
+    color: rgba(250, 246, 241, 0.72);
+    text-decoration: none;
+    display: block;
+  }
+
+  footer a:hover {
+    color: var(--gold-soft);
+  }
+
+  footer a {
+    padding: 6px 0;
+  }
+
+  .dev-credit {
+    max-width: 1160px;
+    margin: 26px auto 0;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 12.5px;
+    color: rgba(250, 246, 241, 0.65);
+  }
+
+  .dev-credit span.heart-tag {
+    color: var(--gold-soft);
+    font-weight: 600;
+  }
+
+  /* ---------- Meet Nida + client reviews ---------- */
+
+  .meet-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    align-items: center;
+    margin-top: 48px;
+  }
+
+  @media (min-width: 860px) {
+    .meet-grid {
+      grid-template-columns: 350px 1fr;
+      gap: 46px;
+    }
+  }
+
+  .meet-photo {
+    position: relative;
+  }
+
+  .meet-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+  }
+
+  .meet-photo .photo-pill {
+    position: absolute;
+    left: 14px;
+    bottom: 14px;
+    background: rgba(255, 255, 255, 0.94);
+    color: var(--ink);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 8px 14px;
+    border-radius: 999px;
+    box-shadow: 0 6px 18px rgba(34, 26, 23, 0.16);
+  }
+
+  .meet-copy .role-line {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 17px;
+    color: var(--rose-dark);
+    margin-bottom: 16px;
+  }
+
+  .meet-copy .lead {
+    margin-bottom: 14px;
+  }
+
+  .meet-copy .btn-row {
+    margin-top: 12px;
+  }
+
+  .reviews-block {
+    margin-top: 52px;
+  }
+
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-top: 26px;
+  }
+
+  @media (min-width: 720px) {
+    .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @media (min-width: 1040px) {
+    .reviews-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  .review-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px;
+    box-shadow: 0 8px 24px rgba(34, 26, 23, 0.04);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .review-card .quote-mark {
+    font-family: var(--serif);
+    font-size: 44px;
+    line-height: 0.6;
+    color: var(--gold);
+  }
+
+  .review-card blockquote {
+    margin: 0;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 15.5px;
+    line-height: 1.7;
+    color: var(--ink-soft);
+  }
+
+  .review-card .reviewer {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--rose);
+    margin-top: auto;
+    padding-top: 6px;
+  }
+
+  footer .contact-line {
+    color: rgba(250, 246, 241, 0.72);
+  }
+
+  /* ---------- Premium mobile & input polish ---------- */
+
+  h1, h2 { text-wrap: balance; }
+
+  html { -webkit-tap-highlight-color: rgba(158, 107, 99, 0.18); }
+
+  :focus-visible {
+    outline: 2px solid var(--rose);
+    outline-offset: 2px;
+  }
+
+  @media (max-width: 899px) {
+    /* Bottom bar already handles navigation here, so the header CTA is redundant */
+    .nav-cta { display: none; }
+    body { padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px)); }
+    .mobile-bar { bottom: calc(12px + env(safe-area-inset-bottom, 0px)); }
+    .mob-tab { min-height: 46px; justify-content: center; }
+    .filter-btn { padding: 10px 18px; }
+    /* 16px keeps iOS Safari from zooming the page when a field is focused */
+    .field input, .field select, .field textarea { font-size: 16px; }
+  }
+
+  @media (max-width: 430px) {
+    .brand-text strong { font-size: 16px; }
+    .brand-text small { font-size: 10px; }
+    .container { padding-top: 28px; }
+    .rules-card { padding: 22px; }
+    .btn-row { flex-direction: column; }
+    .btn-row .btn-rose, .btn-row .btn-primary,
+    .card-footer .btn-secondary, .vault-gate .btn-rose, #submit-date-btn {
+      width: 100%;
+      text-align: center;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-wrap">
+    <a href="#home" class="brand" onclick="switchChapter('home'); return false;">
+      <div class="brand-crest">NA</div>
+      <div class="brand-text">
+        <strong>Nida Aly</strong>
+        <small>Private Bridal Studio &amp; RWP / ISB Travel</small>
+      </div>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary Navigation">
+      <button class="nav-tab active" data-target="home" onclick="switchChapter('home')">01. Studio &amp; Ethos</button>
+      <button class="nav-tab" data-target="vault" onclick="switchChapter('vault')">02. Private Lookbook 🔒</button>
+      <button class="nav-tab" data-target="booking" onclick="switchChapter('booking')">03. Date &amp; Travel Check</button>
+      <button class="nav-tab" data-target="prep" onclick="switchChapter('prep')">04. Bride Prep Guide</button>
+    </nav>
+
+    <button class="nav-cta" onclick="switchChapter('booking')">Check Exact Date</button>
+  </div>
+</header>
+
+<main id="main-content">
+<section id="chapter-home" class="chapter active">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Bahria Town Phase 3 · By Appointment Only</div>
+        <h1>Soft, radiant bridal glam built around your privacy.</h1>
+        <p class="lead">
+          Nida Aly offers dedicated Bridal, Nikah, and Party Makeup in a calm, women-only home studio in Bahria Town Phase 3, Rawalpindi, as well as travel appointments across Rawalpindi and Islamabad.
+        </p>
+
+        <div class="btn-row">
+          <button class="btn-rose" onclick="switchChapter('vault')">Unlock Private Lookbook 🔒</button>
+          <button class="btn-primary" onclick="switchChapter('booking')">Check Date &amp; Travel Rules →</button>
+        </div>
+
+        <div class="trust-strip">
+          <span><strong>100% Women-Only</strong> Studio</span>
+          <span><strong>HD &amp; Dewy</strong> Skin-First Finish</span>
+          <span><strong>RWP &amp; ISB</strong> Doorstep Travel</span>
+        </div>
+      </div>
+
+      <div class="rules-card">
+        <span class="pill-gold">Clear Booking Guidelines</span>
+        <h2>How Appointments Work With Nida</h2>
+
+        <div class="rule-row">
+          <strong>1. Private Home Studio (No Walk-In Visits)</strong>
+          <span>Located in Bahria Town Phase 3, RWP. Studio visits are strictly reserved for confirmed makeup appointments.</span>
+        </div>
+
+        <div class="rule-row">
+          <strong>2. Travel Glam Minimums (RWP &amp; ISB)</strong>
+          <span>Travel appointments are available for <strong>1 Bride</strong> (party makeups optional) OR a minimum of <strong>3 Party Makeups</strong>. Travel &amp; service charges apply.</span>
+        </div>
+
+        <div class="rule-row">
+          <strong>3. Consent-First Client Privacy</strong>
+          <span>Client photos are never posted on public feeds. Female clients unlock our protected lookbook using a private PIN.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-3">
+      <div class="card">
+        <div>
+          <span class="card-tag">Women-Only Vault</span>
+          <h3>Instant PIN Lookbook</h3>
+          <p>View Nikah, Barat, Walima, Mehndi, and Party glam inspirations right away using a private client PIN, no waiting days for follow approvals.</p>
+        </div>
+        <button class="btn-secondary" onclick="switchChapter('vault')">Open Lookbook (PIN 2026) →</button>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-tag">Smart Date Inquiry</span>
+          <h3>Studio vs. Travel Check</h3>
+          <p>Check your exact event date and verify whether your booking qualifies for Bahria Phase 3 studio or RWP/ISB doorstep travel.</p>
+        </div>
+        <button class="btn-secondary" onclick="switchChapter('booking')">Check Your Date →</button>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-tag">Before Your Chair Time</span>
+          <h3>Skin &amp; Bridal Prep</h3>
+          <p>Read Nida's essential pre-appointment skin prep, dupatta pinning, and timing checklist so your big day runs smoothly.</p>
+        </div>
+        <button class="btn-secondary" onclick="switchChapter('prep')">Read Prep Guide →</button>
+      </div>
+    </div>
+
+    <div class="meet-grid">
+      <div class="meet-photo">
+        <img src="nidaaly-portrait.jpg" alt="Portrait of Nida Aly in soft glam bridal makeup" width="1240" height="1268" loading="lazy">
+        <span class="photo-pill">📍 Bahria Town Phase 3 · Rawalpindi</span>
+      </div>
+      <div class="meet-copy">
+        <div class="eyebrow">Meet the Artist</div>
+        <h2>Meet Nida Aly</h2>
+        <p class="role-line">Founder &amp; Lead Bridal Makeup Artist | Nida Aly Bridal &amp; Glam</p>
+        <p class="lead">
+          Nida handles every booking herself, from your first message to the final touch-up on event day. Her women-only home studio in Bahria Town Phase 3 is where brides get ready at a calm, unhurried pace, and she travels across Rawalpindi and Islamabad for weddings that qualify.
+        </p>
+        <p class="lead">
+          Her style is soft, skin-like glam that holds up through long events, heavy jewelry, and flash photography. Clients book her again and again for her honest advice, steady hands, and the way she keeps the whole morning relaxed.
+        </p>
+        <div class="btn-row">
+          <button class="btn-primary" onclick="switchChapter('booking')">Check Your Date With Nida →</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="reviews-block">
+      <div class="eyebrow">Client Reviews</div>
+      <h2>Kind Words From Her Brides</h2>
+      <p class="lead">Real messages from clients, shared by Nida on her Instagram page.</p>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          <blockquote>Hiii Nida... I just want to say thankyou for making my both event looks memorable... everyone loved your work which you did with full dignity.... All the best for your future achievements ....and inshallah I will definitely hire you for any future event happened in my family Lots of love 🥰</blockquote>
+          <span class="reviewer">Bride · Two-Event Booking</span>
+        </div>
+
+        <div class="review-card">
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          <blockquote>I absolutely loved my makeup! ❤️ You created a heavy elegant bridal look that was exactly what I had envisioned for my white saree look. The makeup looked flawless in person and photographed beautifully, staying fresh throughout the shoot. I loved my hair style aswell, I would highly recommend you for any kind of makeup 🌸🌸🌸 thankyou ..!!</blockquote>
+          <span class="reviewer">Bridal Client · White Saree Shoot</span>
+        </div>
+
+        <div class="review-card">
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          <blockquote>hi nida, had such a lovely experience with you! 💗 You were so sweet and kind 💗 the bridal look you created on me were absolutely beautiful and the makeup was literally sooo amazing ✨🤩 your studio has such a nice and welcoming vibe and I really loved the overall experience. Your work is honestly so good and you're really talented at what you do ❤️</blockquote>
+          <span class="reviewer">Bridal Client · September</span>
+        </div>
+
+        <div class="review-card">
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          <blockquote>An exceptional makeup experience from start to finish. The base was smooth and flawless, the eye makeup was beautifully blended, and the overall look was elegant and long-lasting. Excellent attention to detail, quality products, and professional service. Highly recommended. ❤️</blockquote>
+          <span class="reviewer">Bridal Client · September</span>
+        </div>
+
+        <div class="review-card">
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          <blockquote>Obsessed with my classy look by Nida aly, I loved the hairdo too. Thank you for providing such a calm, relaxing and exceptional experience ❤️</blockquote>
+          <span class="reviewer">Party Makeup Client · November</span>
+        </div>
+
+        <div class="review-card">
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          <blockquote>I wanted to tell u... it was really a nice experience with u, the makeup was flawless and according to the event...plus the way u deal with the clients is epic, no one do that..my both days were pretty successful cause of u</blockquote>
+          <span class="reviewer">Bride · Wedding Days</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="chapter-vault" class="chapter">
+  <div class="container">
+    <div style="text-align: center; max-width: 640px; margin: 0 auto 24px;">
+      <div class="eyebrow">Female Clients Only · Privacy Protected</div>
+      <h2>Private Bridal &amp; Glam Lookbook</h2>
+      <p style="color: var(--ink-soft); font-size: 15px; line-height: 1.6;">
+        Because we honor every client's privacy as an amanah, bridal and party transformations are kept inside this PIN-protected gallery.
+      </p>
+    </div>
+
+    <div class="vault-gate" id="vault-lock-screen">
+      <div class="lock-icon">🔒</div>
+      <h3>Enter Bride Access PIN</h3>
+      <p style="font-size: 13.5px; color: var(--muted); margin-top: 6px;">
+        Enter the 4-digit private access code to view sample bridal &amp; soft glam looks.
+      </p>
+
+      <div class="pin-input-row">
+        <input type="password" id="pin-field" maxlength="4" inputmode="numeric" placeholder="••••" aria-label="4-digit PIN" onkeydown="if(event.key==='Enter') unlockVault()">
+      </div>
+
+      <div>
+        <span class="pin-hint">Demo Preview PIN: 2026</span>
+      </div>
+
+      <button class="btn-rose" onclick="unlockVault()">Unlock Lookbook →</button>
+      <p id="pin-error" style="color: #B42318; font-size: 13px; margin-top: 10px; display: none;">
+        Incorrect PIN. Enter 2026 to preview the unlocked gallery.
+      </p>
+    </div>
+
+    <div class="lookbook-unlocked" id="vault-unlocked-content">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; background: var(--emerald-bg); padding: 14px 18px; border-radius: 16px; margin-bottom: 20px;">
+        <span style="color: var(--emerald); font-size: 13.5px; font-weight: 600;">
+          🔓 Unlocked · Women-Only Private Lookbook · 6 Signature Looks
+        </span>
+        <button class="btn-secondary" style="padding: 7px 14px; font-size: 12.5px;" onclick="lockVault()">Lock Gallery</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter lookbook by category">
+        <button class="filter-btn active" onclick="filterLookbook('all', this)">All Looks (6)</button>
+        <button class="filter-btn" onclick="filterLookbook('nikah', this)">Nikah &amp; Walima</button>
+        <button class="filter-btn" onclick="filterLookbook('barat', this)">Barat &amp; Traditional</button>
+        <button class="filter-btn" onclick="filterLookbook('party', this)">Mehndi &amp; Party</button>
+      </div>
+
+      <div class="grid-3" style="margin-top: 0;">
+        <div class="card look-card" data-category="nikah">
+          <div>
+            <div class="photo-frame">
+              <span class="photo-badge">Nikah Soft Glam</span>
+              <span class="duration-pill">2.5 hrs</span>
+              <img src="Luminous-Nikah-Bride.jpg" alt="Luminous Nikah bride with soft glam makeup" loading="lazy">
+            </div>
+            <span class="card-tag">Daytime Ceremony · Dewy Skin</span>
+            <h3>Luminous Nikah Bride</h3>
+            <p>Breathable skin-like base, soft neutral shimmer eyes, wispy lashes, and rose-nude lip tailored for natural daylight photography.</p>
+          </div>
+          <div class="card-footer">
+            <button class="btn-secondary" onclick="goWithPreset('bride', 'Luminous Nikah Bride')">Check Date for This Look →</button>
+          </div>
+        </div>
+
+        <div class="card look-card" data-category="barat">
+          <div>
+            <div class="photo-frame">
+              <span class="photo-badge">Signature Barat</span>
+              <span class="duration-pill">3.5 hrs</span>
+              <img src="Barat-Bridal-Glam.jpg" alt="Royal Barat bridal glam with traditional jewelry" loading="lazy">
+            </div>
+            <span class="card-tag">Full Bridal · Long-Wear HD</span>
+            <h3>Royal Barat Bridal Glam</h3>
+            <p>Sculpted, humidity-resistant bridal finish with deep gold-bronze eye shimmer, classic liner, jewelry &amp; dupatta pinning for Barat nights.</p>
+          </div>
+          <div class="card-footer">
+            <button class="btn-secondary" onclick="goWithPreset('bride', 'Royal Barat Bridal Glam')">Check Date for This Look →</button>
+          </div>
+        </div>
+
+        <div class="card look-card" data-category="nikah">
+          <div>
+            <div class="photo-frame">
+              <span class="photo-badge">Walima Reception</span>
+              <span class="duration-pill">3 hrs</span>
+              <img src="Soft-Champagne-Walima-glow.jpg" alt="Soft champagne Walima reception makeup glow" loading="lazy">
+            </div>
+            <span class="card-tag">Evening Reception · Soft Glow</span>
+            <h3>Soft Champagne Walima</h3>
+            <p>Luminous satin skin, subtle champagne halo eyes, fluffy brows, and soft mauve lips that hold their own under flash photography.</p>
+          </div>
+          <div class="card-footer">
+            <button class="btn-secondary" onclick="goWithPreset('bride', 'Soft Champagne Walima')">Check Date for This Look →</button>
+          </div>
+        </div>
+
+        <div class="card look-card" data-category="party">
+          <div>
+            <div class="photo-frame">
+              <span class="photo-badge">Mehndi / Mayun</span>
+              <span class="duration-pill">1.5 hrs</span>
+              <img src="Radiant-Mehndi-Glam.jpg" alt="Radiant mehndi glam festive makeup" loading="lazy">
+            </div>
+            <span class="card-tag">Vibrant Festive · Sweat-Proof</span>
+            <h3>Radiant Mehndi Glam</h3>
+            <p>Fresh warm glow with golden inner-corner highlights, fluttering lashes, and flushed cheeks built to last through hours of dancing.</p>
+          </div>
+          <div class="card-footer">
+            <button class="btn-secondary" onclick="goWithPreset('party', 'Radiant Mehndi Glam')">Check Group / Studio Slot →</button>
+          </div>
+        </div>
+
+        <div class="card look-card" data-category="party">
+          <div>
+            <div class="photo-frame">
+              <span class="photo-badge">Engagement / Dholki</span>
+              <span class="duration-pill">1.5 hrs</span>
+              <img src="https://images.unsplash.com/photo-1596704017254-9b121068fb31?auto=format&fit=crop&w=800&q=80" alt="Soft Bronze Engagement Makeup" loading="lazy">
+            </div>
+            <span class="card-tag">Bridesmaids &amp; Family (3+ Group Travel)</span>
+            <h3>Soft Bronze Evening Glam</h3>
+            <p>Warm contour blended smooth, a soft smokey wing, and glossy nude lips, ideal for engagements, dholkis, and wedding guests.</p>
+          </div>
+          <div class="card-footer">
+            <button class="btn-secondary" onclick="goWithPreset('party', 'Soft Bronze Evening Glam')">Check Group / Studio Slot →</button>
+          </div>
+        </div>
+
+        <div class="card look-card" data-category="barat">
+          <div>
+            <div class="photo-frame">
+              <span class="photo-badge">Signature Glam</span>
+              <span class="duration-pill">3 hrs</span>
+              <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80" alt="Luxury Bridal Makeup Application &amp; Finish" loading="lazy">
+            </div>
+            <span class="card-tag">Classic Bridal · Luxury Finish</span>
+            <h3>Velvet Traditional Glam</h3>
+            <p>High-definition airbrush-effect base paired with precision eye detailing and custom lash stacking for brides who love a classic look.</p>
+          </div>
+          <div class="card-footer">
+            <button class="btn-secondary" onclick="goWithPreset('bride', 'Velvet Traditional Glam')">Check Date for This Look →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="chapter-booking" class="chapter">
+  <div class="container">
+    <div class="eyebrow">Exact Date Availability &amp; Travel Qualifier</div>
+    <h2>Check Your Date With Nida</h2>
+    <p class="lead">
+      Choose between Nida's private Bahria Town Phase 3 studio or doorstep travel across Rawalpindi and Islamabad.
+    </p>
+
+    <div class="qualifier-panel">
+      <label style="font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);">
+        Step 1 · Select Appointment Type
+      </label>
+
+      <div class="mode-switch">
+        <button type="button" class="mode-card active" id="mode-studio" onclick="setBookingMode('studio')">
+          <strong>Bahria Town Phase 3 Studio</strong>
+          <span>Confirmed makeup appointments only (no casual walk-in visits). Single or group bookings welcome.</span>
+        </button>
+
+        <button type="button" class="mode-card" id="mode-travel" onclick="setBookingMode('travel')">
+          <strong>Travel Glam (RWP / Islamabad)</strong>
+          <span>Requires <strong>1 Bride</strong> (party makeups optional) OR at least <strong>3 Party Makeups</strong>. Travel &amp; service charges apply.</span>
+        </button>
+      </div>
+
+      <form class="form-grid" onsubmit="submitDateCheck(event)">
+        <div class="field">
+          <label for="client-name">Your Full Name</label>
+          <input id="client-name" type="text" placeholder="e.g. Ayesha Tariq" required>
+        </div>
+
+        <div class="field">
+          <label for="client-phone">WhatsApp Number</label>
+          <input id="client-phone" type="tel" placeholder="03XX-XXXXXXX" required>
+        </div>
+
+        <div class="field">
+          <label for="exact-date">Exact Event Date</label>
+          <input id="exact-date" type="date" required>
+        </div>
+
+        <div class="field">
+          <label for="preferred-look">Preferred Look (Optional)</label>
+          <select id="preferred-look">
+            <option value="Not decided yet">Not decided yet</option>
+            <option value="Luminous Nikah Bride">Luminous Nikah Bride</option>
+            <option value="Royal Barat Bridal Glam">Royal Barat Bridal Glam</option>
+            <option value="Soft Champagne Walima">Soft Champagne Walima</option>
+            <option value="Radiant Mehndi Glam">Radiant Mehndi Glam</option>
+            <option value="Soft Bronze Evening Glam">Soft Bronze Evening Glam</option>
+            <option value="Velvet Traditional Glam">Velvet Traditional Glam</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="bride-count">Bridal / Nikah Bookings</label>
+          <select id="bride-count" onchange="evaluateTravelRule()">
+            <option value="1">1 Bride (Nikah / Barat / Walima)</option>
+            <option value="0" selected>No Bride (Party Makeups Only)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="party-count">Number of Party Makeups</label>
+          <select id="party-count" onchange="evaluateTravelRule()">
+            <option value="0">0 Party Makeups</option>
+            <option value="1">1 Party Makeup</option>
+            <option value="2">2 Party Makeups</option>
+            <option value="3" selected>3 Party Makeups</option>
+            <option value="4">4+ Party Makeups</option>
+          </select>
+        </div>
+
+        <div class="field" id="sector-wrapper" style="display: none; grid-column: 1 / -1;">
+          <label for="sector-area">Your Sector / Society (RWP or ISB)</label>
+          <input id="sector-area" type="text" placeholder="e.g. F-10 Islamabad, DHA Phase 2, Bahria Phase 7">
+        </div>
+
+        <div style="grid-column: 1 / -1;">
+          <div id="rule-feedback" class="status-box status-valid">
+            <strong>Bahria Phase 3 Studio Selected:</strong> Confirmed makeup appointments only (no walk-in visits). Ready to check your exact date.
+          </div>
+        </div>
+
+        <div style="grid-column: 1 / -1; margin-top: 6px;">
+          <button type="submit" id="submit-date-btn" class="btn-primary">Send Date Inquiry to Nida →</button>
+          <div class="toast" id="date-toast"></div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="chapter-prep" class="chapter">
+  <div class="container">
+    <div class="eyebrow">Smooth Chair Experience</div>
+    <h2>Bride &amp; Client Prep Guide</h2>
+    <p class="lead">
+      A few simple steps before your appointment mean well-prepped skin, an on-time finish, and a relaxed event day.
+    </p>
+
+    <ul class="prep-list">
+      <li>
+        <strong>1. Arrive With Clean, Moisturized Skin</strong>
+        Please come with a freshly washed face and avoid heavy oils or new skincare treatments 48 hours before your event so your base sits smoothly on your skin.
+      </li>
+      <li>
+        <strong>2. Button-Down or Wide-Neck Outfit</strong>
+        Wear a front-open shirt or wide neckline during your makeup and hair session so changing into your bridal or party outfit never disturbs your glam.
+      </li>
+      <li>
+        <strong>3. Bring Dupatta, Jewelry &amp; Pins Ready</strong>
+        Have your dupatta, tikka/jhoomer, and safety pins unpacked before your slot begins so dupatta setting stays crisp and on schedule.
+      </li>
+      <li>
+        <strong>4. Studio Privacy &amp; Punctuality Policy</strong>
+        Because Nida operates a private home-based studio in Bahria Town Phase 3, visits are strictly by confirmed appointment only and no unscheduled guests or walk-ins are permitted.
+      </li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<nav class="mobile-bar" aria-label="Mobile Navigation">
+  <button class="mob-tab active" data-target="home" onclick="switchChapter('home')">
+    <span>✨</span>
+    <span>Studio</span>
+  </button>
+  <button class="mob-tab" data-target="vault" onclick="switchChapter('vault')">
+    <span>🔒</span>
+    <span>Lookbook</span>
+  </button>
+  <button class="mob-tab" data-target="booking" onclick="switchChapter('booking')">
+    <span>📅</span>
+    <span>Date Check</span>
+  </button>
+  <button class="mob-tab" data-target="prep" onclick="switchChapter('prep')">
+    <span>🤍</span>
+    <span>Prep Guide</span>
+  </button>
+</nav>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <h3>Nida Aly Makeup Artistry</h3>
+      <p>Home-Based Bridal Studio · Bahria Town Phase 3, Rawalpindi<br>Travel Glam Across Rawalpindi &amp; Islamabad · By Appointment Only</p>
+    </div>
+    <div>
+      <h3>Instagram Profiles</h3>
+      <a href="https://www.instagram.com/makeupbynidaaly" target="_blank" rel="noopener">Main Page: @makeupbynidaaly ↗</a>
+      <a href="https://www.instagram.com/glambynidaaly" target="_blank" rel="noopener">Private Portfolio: @glambynidaaly ↗</a>
+    </div>
+    <div>
+      <h3>Contact Nida</h3>
+      <a href="sms:03348730888">Text: 03348730888</a>
+      <a href="mailto:nidaali1172@gmail.com">Email: nidaali1172@gmail.com</a>
+      <p class="contact-line">By appointment only · Women-only studio</p>
+    </div>
+  </div>
+
+  <div class="dev-credit">
+    <span><span class="heart-tag">Built with heart &amp; developed by Arbab</span> · Demo purpose only (100% customizable)</span>
+    <span>Customizable dates, policies, bridal packages &amp; travel charges</span>
+  </div>
+</footer>
+
+<script>
+  let currentMode = 'studio';
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const today = new Date().toISOString().split('T')[0];
+    document.getElementById('exact-date').setAttribute('min', today);
+  });
+
+  function switchChapter(targetId) {
+    document.querySelectorAll('.chapter').forEach(sec => sec.classList.remove('active'));
+    const activeSec = document.getElementById('chapter-' + targetId);
+    if (activeSec) activeSec.classList.add('active');
+
+    document.querySelectorAll('.nav-tab, .mob-tab').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.target === targetId);
+    });
+
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function unlockVault() {
+    const val = document.getElementById('pin-field').value.trim();
+    const err = document.getElementById('pin-error');
+    if (val === '2026') {
+      err.style.display = 'none';
+      document.getElementById('vault-lock-screen').style.display = 'none';
+      document.getElementById('vault-unlocked-content').style.display = 'block';
+    } else {
+      err.style.display = 'block';
+    }
+  }
+
+  function lockVault() {
+    document.getElementById('pin-field').value = '';
+    document.getElementById('vault-unlocked-content').style.display = 'none';
+    document.getElementById('vault-lock-screen').style.display = 'block';
+  }
+
+  function filterLookbook(category, btnEl) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btnEl.classList.add('active');
+
+    document.querySelectorAll('.look-card').forEach(card => {
+      if (category === 'all' || card.dataset.category === category) {
+        card.classList.remove('hidden');
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+  }
+
+  function goWithPreset(type, lookName) {
+    switchChapter('booking');
+    if (type === 'bride') {
+      document.getElementById('bride-count').value = '1';
+    } else {
+      document.getElementById('bride-count').value = '0';
+      document.getElementById('party-count').value = '3';
+    }
+    if (lookName) {
+      document.getElementById('preferred-look').value = lookName;
+    }
+    evaluateTravelRule();
+  }
+
+  function setBookingMode(mode) {
+    currentMode = mode;
+    document.getElementById('mode-studio').classList.toggle('active', mode === 'studio');
+    document.getElementById('mode-travel').classList.toggle('active', mode === 'travel');
+    document.getElementById('sector-wrapper').style.display = mode === 'travel' ? 'block' : 'none';
+    evaluateTravelRule();
+  }
+
+  function evaluateTravelRule() {
+    const brides = parseInt(document.getElementById('bride-count').value, 10) || 0;
+    const party = parseInt(document.getElementById('party-count').value, 10) || 0;
+    const box = document.getElementById('rule-feedback');
+    const btn = document.getElementById('submit-date-btn');
+
+    if (currentMode === 'studio') {
+      box.className = 'status-box status-valid';
+      box.innerHTML = '<strong>Bahria Phase 3 Studio Selected:</strong> Confirmed makeup appointments only (no walk-in visits). Ready to check your exact date.';
+      btn.disabled = false;
+      btn.style.opacity = '1';
+      return;
+    }
+
+    if (brides >= 1 || party >= 3) {
+      box.className = 'status-box status-valid';
+      box.innerHTML = '<strong>Eligible for RWP / ISB Travel Glam:</strong> Meets Nida\'s travel requirement (1 Bride or at least 3 Party Makeups). Travel &amp; service charges will be included in your quote.';
+      btn.disabled = false;
+      btn.style.opacity = '1';
+    } else {
+      box.className = 'status-box status-warn';
+      box.innerHTML = '<strong>Travel Minimum Not Met:</strong> Nida travels only for <strong>1 Bride</strong> (party makeups optional) or at least <strong>3 Party Makeups</strong>. Please add more party bookings or switch to her Bahria Phase 3 Studio option.';
+      btn.disabled = true;
+      btn.style.opacity = '0.5';
+    }
+  }
+
+  function submitDateCheck(e) {
+    e.preventDefault();
+    const name = document.getElementById('client-name').value.trim();
+    const date = document.getElementById('exact-date').value;
+    const look = document.getElementById('preferred-look').value;
+    const brides = document.getElementById('bride-count').value;
+    const party = document.getElementById('party-count').value;
+    const modeLabel = currentMode === 'studio' ? 'Bahria Phase 3 Studio' : 'RWP / ISB Travel';
+
+    const toast = document.getElementById('date-toast');
+    toast.innerHTML = `<strong>Demo Inquiry Ready for ${name}</strong>In the live version, this opens WhatsApp with your pre-filled details: <em>${date} · ${modeLabel} · ${brides} Bride(s), ${party} Party · Look: ${look}</em>.`;
+    toast.style.display = 'block';
+  }
+</script>
+</body>
+</html>
