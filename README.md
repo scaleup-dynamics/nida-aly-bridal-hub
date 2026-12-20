@@ -6,7 +6,7 @@ Built as a personalized outreach demo. Single HTML file, no build step, no depen
 
 ## Live demo
 
-Open `nida_aly_bridal_v1.html` in a browser, or serve the folder:
+Open `index.html` in a browser, or serve the folder:
 
 ```
 python -m http.server 8000
